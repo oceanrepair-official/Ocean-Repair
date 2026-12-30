@@ -1,172 +1,111 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <title>雨水まもる君 | Ocean Repair</title>
-
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/rain-guard.css">
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雨水まもる君 | Ocean Repair</title>
+<meta name="description" content="高性能な防食・防水プライマー。強力な防水・防食性能。雨漏り対策や屋外補修に最適。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="script.js"></script>
 </head>
-
-<body>
+<body class="product">
 
 <header>
-  <div class="header-inner">
-
-    <div class="header-left">Ocean Repair</div>
-
-    <div class="hamburger" id="hamburger">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-
-    <div class="header-right" id="nav-menu">
-      <a href="index.html">ホーム</a>
-      <a href="products.html">商品紹介</a>
-      <a href="shop.html">ショップ</a>
-      <a href="company.html">会社概要</a>
-    </div>
-
-  </div>
+  <a class="logo" href="index.html">Ocean Repair</a>
+  <nav aria-label="メニュー">
+    <button class="menu" type="button" aria-expanded="false" aria-controls="menu">メニュー</button>
+    <div id="menu"><a href="index.html">ホーム</a><a href="products.html">商品紹介</a><a href="shop.html">ショップ</a><a href="company.html">会社概要</a></div>
+    <a class="buy" href="https://www.rakuten.co.jp/oceanrepair/" target="_blank" rel="noopener">楽天で購入</a>
+  </nav>
 </header>
 
+<main>
+<section class="can-hero">
+    <canvas id="can-canvas" data-id="rain" role="img" aria-label="回転する雨水まもる君の缶"></canvas>
+    <img class="fallback" src="png/cans/rain.webp" alt="雨水まもる君の缶">
+    <div class="title">
+      <h1><small>高性能な防食・防水プライマー</small> 雨水まもる君</h1>
+      <a class="buy big" href="https://www.rakuten.co.jp/oceanrepair/" target="_blank" rel="noopener">楽天で購入</a>
+      <p class="hint">缶は指やマウスで回せます</p>
+    </div>
+  </section>
 
-
-<section class="product-hero">
-  <img src="png/雨水まもる君500gNEW.png" alt="雨水まもる君">
-</section>
-
-
-<section class="product-content">
-
-<h1>高性能な防食・防水プライマー<br>雨水まもる君</h1>
-
-<h2>雨水まもる君とは？</h2>
-
-<p>
-「雨水まもる君」は、金属・木材・コンクリートなど幅広い素材に対応した、<strong>防食・防水用の高性能プライマー</strong>です。
-</p>
-
-<p>
-高い浸透力により素材内部まで成分が行き渡り、劣化部分の補強と同時に、<strong>長期間にわたる保護</strong>を実現します。
-</p>
-
-<p>
-<strong>錆びた鉄部や水分を吸収しやすい木材</strong>にも対応し、修理・補修・改修・新設などあらゆる施工シーンで活躍します。
-</p>
-
-<ul>
+  <section class="intro">
+    <svg class="edge" data-color="#ffffff" data-flip aria-hidden="true"><path/></svg>
+    <img src="png/rain-photo.webp" alt="雨水まもる君の缶の写真" width="720" height="687">
+    <div>
+      <h2>雨水まもる君とは？</h2>
+<p>「雨水まもる君」は、金属・木材・コンクリートなど幅広い素材に対応した、<strong>防食・防水用の高性能プライマー</strong>です。</p>
+<p>高い浸透力により素材内部まで成分が行き渡り、劣化部分の補強と同時に、<strong>長期間にわたる保護</strong>を実現します。</p>
+<p><strong>錆びた鉄部や水分を吸収しやすい木材</strong>にも対応し、修理・補修・改修・新設などあらゆる施工シーンで活躍します。</p>
+<ul class="rows">
 <li>耐アルカリ性</li>
 <li>高い浸透性</li>
 <li>強い材料強度</li>
 </ul>
+<p>雨水まもる君はこれらすべてを備えた高性能プライマーです。</p>
+    </div>
+  </section>
 
-<p>
-雨水まもる君はこれらすべてを備えた高性能プライマーです。
-</p>
-
-
-<h2>主な特徴</h2>
-
-<ul>
-
-<li>耐アルカリ・耐酸性・耐溶剤</li>
-<p>過酷な環境下でも性能を維持し、腐食や劣化から素材をしっかり保護します。</p>
-
-<li>
-強い浸透性
-</li>
-<p>細部や内部まで深く浸透し、素材の内側から補強を行います。</p>
-
-<li>
-強い材料強度
-</li>
-<p>塗布後は強固な被膜を形成し、素材の耐久性と強度を大幅に向上させます。</p>
-
+  <section class="split pale">
+    <h2>主な特徴</h2>
+    <div>
+<ul class="rows">
+<li>耐アルカリ・耐酸性・耐溶剤<br><span>過酷な環境下でも性能を維持し、腐食や劣化から素材をしっかり保護します。</span></li>
+<li>強い浸透性<br><span>細部や内部まで深く浸透し、素材の内側から補強を行います。</span></li>
+<li>強い材料強度<br><span>塗布後は強固な被膜を形成し、素材の耐久性と強度を大幅に向上させます。</span></li>
 </ul>
+    </div>
+  </section>
 
-
-<h2>付帯機能</h2>
-
+  <section class="split">
+    <h2>付帯機能</h2>
+    <div>
 <h3>優れた接着性</h3>
-
-<p>
-エポキシ樹脂、不飽和ポリエステル、ビニルエステルなどのライニング材と強固に接着し、
-後工程をスムーズに行えます。
-</p>
-
-<p>
-雨水まもる君は表層に浸透し、
-表層強度を大幅に向上させることで
-剥がれを防ぎます。
-</p>
-
+<p>エポキシ樹脂、不飽和ポリエステル、ビニルエステルなどのライニング材と強固に接着し、後工程をスムーズに行えます。</p>
+<p>雨水まもる君は表層に浸透し、表層強度を大幅に向上させることで剥がれを防ぎます。</p>
 <h3>施工性の高さ</h3>
-
-<p>
-ハケ・ローラー・スプレーなど多様な方法で均一に塗布でき、現場環境に応じた柔軟な施工が可能です。
-</p>
-
+<p>ハケ・ローラー・スプレーなど多様な方法で均一に塗布でき、現場環境に応じた柔軟な施工が可能です。</p>
 <h3>幅広い用途への対応力</h3>
+<p>補修から新設まで、<strong>さまざまな施工シーン</strong>に対応し、<strong>安定した品質</strong>を提供します。</p>
+<p>塗り重ねることで<strong>重防食塗装</strong>としても使用できます。</p>
+    </div>
+  </section>
 
-<p>
-補修から新設まで、<strong>さまざまな施工シーン</strong>に対応し、
-<strong>安定した品質</strong>を提供します。
-</p>
+  <section class="gallery" aria-label="雨水まもる君の紹介画像">
+    <a href="png/IMG_2192.jpg"><img loading="lazy" src="png/IMG_2192.jpg" alt="雨水まもる君は金属、コンクリート、木材を守る防食・防水プライマー" width="1170" height="1164"></a>
+    <a href="png/IMG_2193.jpg"><img loading="lazy" src="png/IMG_2193.jpg" alt="雨水まもる君の主な特徴" width="1170" height="1161"></a>
+    <a href="png/IMG_2194.jpg"><img loading="lazy" src="png/IMG_2194.jpg" alt="雨水まもる君が対応する素材の一覧" width="1170" height="1160"></a>
+    <a href="png/IMG_2195.jpg"><img loading="lazy" src="png/IMG_2195.jpg" alt="雨水まもる君の使用方法" width="1170" height="1159"></a>
+  </section>
 
-<p>
-塗り重ねることで
-<strong>重防食塗装</strong>としても使用できます。
-</p>
+  <section class="contact">
+    <h3>販売元</h3><p>株式会社OCEAN REPAIR</p>
+    <address>〒192-0911 東京都八王子市打越町1157-16<br><a class="mail" href="mailto:oceanrepair@e-mail.jp">oceanrepair@e-mail.jp</a><br>TEL：<a href="tel:042-636-7360">042-636-7360</a></address>
+    <p class="buttons"><a class="line big" href="company.html#contact">お問い合わせはこちら</a></p>
+  </section>
 
-</section>
+  <section class="others">
+    <h2>ほかの製品</h2>
+    <div class="picker">
+      <a href="multi-repair.html"><img src="png/cans/repair.webp" alt="" width="246" height="515"><span>マルチリペア</span></a>
+      <a href="cement-bonder.html"><img src="png/cans/bonder.webp" alt="" width="398" height="395"><span>セメントボンダー</span></a>
+      <a href="multi-defender.html"><img src="png/cans/defender.webp" alt="" width="246" height="515"><span>マルチディフェンダー</span></a>
+      <a href="woodguardpro.html"><img src="png/cans/wood.webp" alt="" width="398" height="395"><span>WoodguardPro</span></a>
+    </div>
+  </section>
+</main>
 
-
-
-<section class="product-gallery">
-
-<img src="png/IMG_2192.jpg" alt="">
-<img src="png/IMG_2193.jpg" alt="">
-<img src="png/IMG_2194.jpg" alt="">
-<img src="png/IMG_2195.jpg" alt="">
-
-</section>
-
-
-<section class="product-company">
-
-<h3>販売元</h3>
-
-<p>
-株式会社OCEAN REPAIR<br>
-東京都八王子市打越町1157-16<br>
-E-mail: oceanrepair＠e-mail..jp<br>
-☎ 042-636-7360
-</p>
-
-<div class="contact-button">
-<a href="company.html" class="cta-button">お問い合わせはこちら</a>
-</div>
-
-</section>
-
-
-<footer class="site-footer">
-  <div class="footer-bottom">
-    © 2026 Ocean Repair
-  </div>
+<footer>
+  <div><p class="logo">Ocean Repair</p><p>接着・塗装・滑り止め<br>株式会社OCEAN REPAIR</p></div>
+  <address>〒192-0911 東京都八王子市打越町1157-16<br><a class="mail" href="mailto:oceanrepair@e-mail.jp">oceanrepair@e-mail.jp</a><br>TEL：<a href="tel:042-636-7360">042-636-7360</a></address>
+  <div class="links"><a href="index.html">ホーム</a><a href="products.html">商品紹介</a><a href="shop.html">ショップ</a><a href="company.html">会社概要</a></div>
+  <div class="links"><a href="https://www.rakuten.co.jp/oceanrepair/" target="_blank" rel="noopener">楽天公式ショップ</a><a href="https://www.instagram.com/ocean.repair/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@oceanrepair" target="_blank" rel="noopener">YouTube</a><a href="https://lite.tiktok.com/t/ZS9epU5FXoA6Y-mF6Z2/" target="_blank" rel="noopener">TikTok</a></div>
+  <p class="copy">© 2026 Ocean Repair. All rights reserved.</p>
 </footer>
-
-<script>
-const hamburger = document.getElementById("hamburger");
-const navMenu = document.getElementById("nav-menu");
-
-hamburger.addEventListener("click", function(){
-  navMenu.classList.toggle("active");
-});
-</script>
 
 </body>
 </html>

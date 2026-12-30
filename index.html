@@ -1,188 +1,94 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Ocean Repair｜高性能 接着・補修・防水ソリューション</title>
-
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/index.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ocean Repair｜塗るだけで、素材の寿命をのばす。</title>
+<meta name="description" content="接着・塗装・滑り止め。さまざまな素材に、これからの強さを。株式会社OCEAN REPAIRの高性能な接着プライマー。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="script.js"></script>
 </head>
-
 <body>
 
-
 <header>
-  <div class="header-inner">
-
-    <div class="header-left">Ocean Repair</div>
-
-    <div class="hamburger" id="hamburger">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-
-    <div class="header-right" id="nav-menu">
-      <a href="index.html">ホーム</a>
-      <a href="products.html">商品紹介</a>
-      <a href="shop.html">ショップ</a>
-      <a href="company.html">会社概要</a>
-    </div>
-
-  </div>
+  <a class="logo" href="index.html">Ocean Repair</a>
+  <nav aria-label="メニュー">
+    <button class="menu" type="button" aria-expanded="false" aria-controls="menu">メニュー</button>
+    <div id="menu"><a href="index.html" aria-current="page">ホーム</a><a href="products.html">商品紹介</a><a href="shop.html">ショップ</a><a href="company.html">会社概要</a></div>
+    <a class="buy" href="https://www.rakuten.co.jp/oceanrepair/" target="_blank" rel="noopener">楽天で購入</a>
+  </nav>
 </header>
 
 <main>
-
-
 <section class="hero">
-  <div class="hero-content">
-    <h1>
-      高性能 接着・補修・防水を<br>
-      これ一本で。
-    </h1>
-    <p>
-      オーシャンリペアは、独自技術による<br>
-      プロ仕様の補修・保護ソリューションを提供します。
-    </p>
+    <canvas id="hero-canvas" role="img" aria-label="回転するマルチリペアの缶と、流れ落ちる透明な液体"></canvas>
+    <img class="fallback" src="png/cans/repair.webp" alt="マルチリペアの缶">
+    <h1><span>塗るだけで、</span><span>素材の寿命をのばす。</span></h1>
+    <p class="lead">接着・塗装・滑り止め。<br>さまざまな素材に、<wbr>これからの強さを。</p>
+    <p class="hint">缶は指やマウスで回せます</p>
+  </section>
 
-    <div class="hero-buttons">
-      <a href="products.html" class="btn primary">商品を見る</a>
-      <a href="https://www.rakuten.co.jp/oceanrepair/" target="_blank" class="btn secondary">
-        楽天で購入
-      </a>
-    </div>
-  </div>
-</section>
+  <section class="about">
+    <svg class="edge" data-color="#ffffff" data-flip aria-hidden="true"><path/></svg>
+    <h2>現場の課題を、<br>高性能な接着・補修技術で。</h2>
+    <p>私たち株式会社OCEAN REPAIRは、他社にはない高性能な接着プライマーを開発・販売しています。独自技術により、さまざまな素材の接着・塗装・滑り止めを可能にし、建築・補修・メンテナンスの現場を力強く支えます。</p>
+  </section>
 
+  <section class="strength" id="strength">
+    <article>
+      <svg viewBox="0 0 300 300" aria-hidden="true"><path fill="#dfe6ec" d="M0 0h300v300H0z"/><path fill="#8b98a1" d="M0 0h300v112H0z"/><path fill="#a9b5bd" d="M0 0h300v26H0z"/><path class="sway" fill="#0056b3" d="M-60 112q60 22 120 4t120 4 120-4 120 4v54q-60-18-120 0t-120-4-120 4-120-4z"/><path fill="#223134" opacity=".82" d="M0 176q75-14 150 0t150 0v124H0z"/><g fill="#5d6c70"><circle cx="60" cy="220" r="8"/><circle cx="120" cy="256" r="12"/><circle cx="190" cy="214" r="6"/><circle cx="238" cy="248" r="10"/></g></svg>
+      <h3>圧倒的な接着力</h3><p>特許技術をベースに、金属・コンクリート・木材など多素材に強力密着。</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 300 300" aria-hidden="true"><path fill="#0056b3" d="M0 0h300v300H0z"/><path fill="#223134" d="M0 214h300v86H0z"/><path fill="#fff" d="M0 200h300v16H0z"/><g class="rain" fill="#9cc6f2"><path d="M80 40q-20 32 0 44 20-12 0-44z"/><path d="M160 10q-20 32 0 44 20-12 0-44z"/><path d="M226 60q-20 32 0 44 20-12 0-44z"/></g><g fill="#9cc6f2"><path d="M46 200q0-24 34-24t34 24z"/><path d="M136 200q0-16 24-16t24 16z"/><path d="M196 200q0-22 32-22t32 22z"/></g></svg>
+      <h3>防水・防食性能</h3><p>水回りや屋外環境でも性能を発揮。雨漏り・腐食対策に最適。</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 300 300" aria-hidden="true"><path fill="#223134" d="M0 0h300v300H0z"/><g class="stroke"><path fill="#7fb2e8" d="M-260 92h400q12 14 0 28t0 30 0 30 0 32h-400z"/><path fill="#d5dde3" d="M136 84h46v136h-46z"/><path stroke="#a9b5bd" stroke-width="4" d="M140 108h40M140 132h40M140 156h40M140 180h40M140 204h40"/><path fill="#8b98a1" d="M182 78h24v148h-24z"/><path fill="#0056b3" d="M206 136h110q14 16 0 32H206z"/></g></svg>
+      <h3>プロが選ぶ信頼性</h3><p>建築・防水・補修の現場で選ばれ続ける、独自の高度な耐久性能。</p>
+    </article>
+  </section>
 
-<section class="strengths">
-  <h2>オーシャンリペアの強み</h2>
-
-  <div class="strengths-grid">
-    <div class="strength-item">
-      <h3>圧倒的な接着力</h3>
-      <p>特許技術をベースに、金属・コンクリート・木材など多素材に強力密着。</p>
-    </div>
-
-    <div class="strength-item">
-      <h3>防水・防食性能</h3>
-      <p>水回りや屋外環境でも性能を発揮。雨漏り・腐食対策に最適。</p>
-    </div>
-
-    <div class="strength-item">
-      <h3>プロが選ぶ信頼性</h3>
-      <p>建築・防水・補修の現場で選ばれ続けるオーシャンリペア独自の高度な耐久性能。</p>
-    </div>
-  </div>
-</section>
-
-
-<section class="featured-products">
-  <h2>主力製品</h2>
-
-  <div class="products-grid">
-    <div class="product-box">
-      <div class="product-image">
-        <img src="png/compass1732929653.webp" alt="マルチリペア">
+  <section class="products" id="products">
+    <svg class="edge" data-color="#f5f7fa" data-flip aria-hidden="true"><path/></svg>
+    <h2>用途で選べる5つの製品</h2>
+    <div class="stage">
+      <canvas id="stage-canvas" role="img" aria-label="選んだ商品の缶"></canvas>
+      <img class="fallback" id="stage-fallback" src="png/cans/repair.webp" alt="">
+      <div class="info" aria-live="polite">
+        <h3 id="name">マルチリペア</h3>
+        <p id="text">さまざまな素材に、接着や塗装がしっかりつく表面処理材です。</p>
+        <a class="more" id="more" href="multi-repair.html">詳しく見る</a>
       </div>
-      <h3>マルチリペア</h3>
-      <p>接着・補修・防水を一本で。あらゆる現場に対応。</p>
-      <a href="multi-repair.html">詳しく見る →</a>
     </div>
-
-    <div class="product-box">
-      <div class="product-image">
-        <img src="png/雨水まもる君500gNEW.png" alt="雨水まもる君">
-      </div>
-      <h3>雨水まもる君</h3>
-      <p>雨漏り・防食対策に特化した高性能防水材。</p>
-      <a href="rain-guard.html">詳しく見る →</a>
+    <div class="picker" id="picker">
+      <a href="multi-repair.html" data-id="repair" data-text="さまざまな素材に、接着や塗装がしっかりつく表面処理材です。"><img src="png/cans/repair.webp" alt="" width="246" height="515"><span>マルチリペア</span></a>
+      <a href="cement-bonder.html" data-id="bonder" data-text="コンクリート・モルタル専用。高い密着力で剥離を防止。"><img src="png/cans/bonder.webp" alt="" width="398" height="395"><span>セメントボンダー</span></a>
+      <a href="rain-guard.html" data-id="rain" data-text="強力な防水・防食性能。雨漏り対策や屋外補修に最適。"><img src="png/cans/rain.webp" alt="" width="398" height="395"><span>雨水まもる君</span></a>
+      <a href="multi-defender.html" data-id="defender" data-text="防水と粘着グリップを両立。スポーツ用品にも使えるコート剤。"><img src="png/cans/defender.webp" alt="" width="246" height="515"><span>マルチディフェンダー</span></a>
+      <a href="woodguardpro.html" data-id="wood" data-text="木材の風合いを保ちながら、防水・防蝕・紫外線対策を同時に。"><img src="png/cans/wood.webp" alt="" width="398" height="395"><span>WoodguardPro</span></a>
     </div>
-  </div>
-</section>
+  </section>
 
-
-<section class="usage">
-  <h2>オーシャンリペアの商品はこんな方に選ばれています</h2>
-
-  <ul>
-    <li>建築・塗装・防水業者様</li>
-    <li>リフォーム・メンテナンス業者様</li>
-    <li>高性能補修材を求めるDIYユーザー様</li>
-  </ul>
-</section>
-
-
-<section class="purchase">
-  <h2>ご購入について</h2>
-  <p>
-    オーシャンリペア製品は、正規販売店にてご購入いただけます。
-  </p>
-
-  <a href="shop.html" class="btn primary">購入方法を見る</a>
-</section>
-
+  <section class="buying">
+    <svg class="edge" data-color="#f5f7fa" aria-hidden="true"><path/></svg>
+    <h2>こんな方に<wbr>選ばれています</h2>
+    <ul><li>建築・塗装・防水業者様</li><li>リフォーム・メンテナンス業者様</li><li>高性能補修材を求めるDIYユーザー様</li></ul>
+    <p>オーシャンリペア製品は、正規販売店にてご購入いただけます。</p>
+    <p class="buttons"><a class="buy big" href="https://www.rakuten.co.jp/oceanrepair/" target="_blank" rel="noopener">楽天公式ショップへ</a><a class="line big" href="shop.html">購入方法を見る</a></p>
+  </section>
 </main>
 
-<footer class="site-footer">
-
-  <div class="footer-inner">
-
-    
-    <div class="footer-company">
-      <h3>Ocean Repair</h3>
-      <p>
-        高性能 接着・補修・防水ソリューション<br>
-        株式会社OCEAN REPAIR
-      </p>
-      <p class="footer-address">
-        〒192-0911<br>
-        東京都八王子市打越町1157-16<br>
-        TEL：042-636-7360
-      </p>
-    </div>
-
-    
-    <div class="footer-nav">
-      <h4>サイトメニュー</h4>
-      <ul>
-        <li><a href="index.html">ホーム</a></li>
-        <li><a href="products.html">商品紹介</a></li>
-        <li><a href="shop.html">ショップ</a></li>
-        <li><a href="company.html">会社概要</a></li>
-      </ul>
-    </div>
-
-    
-    <div class="footer-links">
-      <h4>公式リンク</h4>
-      <ul>
-        <li><a href="https://www.rakuten.co.jp/oceanrepair/" target="_blank">楽天公式ショップ</a></li>
-        <li><a href="https://www.instagram.com/ocean.repair/" target="_blank">Instagram</a></li>
-        <li><a href="https://www.youtube.com/@oceanrepair" target="_blank">YouTube</a></li>
-        <li><a href="https://lite.tiktok.com/t/ZS9epU5FXoA6Y-mF6Z2/" target="_blank">TikTok</a></li>
-      </ul>
-    </div>
-
-  </div>
-
-  <div class="footer-bottom">
-    <p>© 2025 Ocean Repair. All rights reserved.</p>
-  </div>
-
+<footer>
+  <div><p class="logo">Ocean Repair</p><p>接着・塗装・滑り止め<br>株式会社OCEAN REPAIR</p></div>
+  <address>〒192-0911 東京都八王子市打越町1157-16<br><a class="mail" href="mailto:oceanrepair@e-mail.jp">oceanrepair@e-mail.jp</a><br>TEL：<a href="tel:042-636-7360">042-636-7360</a></address>
+  <div class="links"><a href="index.html" aria-current="page">ホーム</a><a href="products.html">商品紹介</a><a href="shop.html">ショップ</a><a href="company.html">会社概要</a></div>
+  <div class="links"><a href="https://www.rakuten.co.jp/oceanrepair/" target="_blank" rel="noopener">楽天公式ショップ</a><a href="https://www.instagram.com/ocean.repair/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@oceanrepair" target="_blank" rel="noopener">YouTube</a><a href="https://lite.tiktok.com/t/ZS9epU5FXoA6Y-mF6Z2/" target="_blank" rel="noopener">TikTok</a></div>
+  <p class="copy">© 2026 Ocean Repair. All rights reserved.</p>
 </footer>
-
-<script>
-const hamburger = document.getElementById("hamburger");
-const navMenu = document.getElementById("nav-menu");
-
-hamburger.addEventListener("click", function(){
-  navMenu.classList.toggle("active");
-});
-</script>
 
 </body>
 </html>

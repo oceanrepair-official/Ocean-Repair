@@ -1,146 +1,75 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>商品紹介 | Ocean Repair</title>
-
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/product-detail.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>商品紹介 | Ocean Repair</title>
+<meta name="description" content="マルチリペア、セメントボンダー、雨水まもる君、マルチディフェンダー、WoodguardProの紹介。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script type="module" src="script.js"></script>
 </head>
-
 <body>
 
 <header>
-  <div class="header-inner">
-
-    <div class="header-left">Ocean Repair</div>
-
-    <div class="hamburger" id="hamburger">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-
-    <div class="header-right" id="nav-menu">
-      <a href="index.html">ホーム</a>
-      <a href="products.html">商品紹介</a>
-      <a href="shop.html">ショップ</a>
-      <a href="company.html">会社概要</a>
-    </div>
-
-  </div>
+  <a class="logo" href="index.html">Ocean Repair</a>
+  <nav aria-label="メニュー">
+    <button class="menu" type="button" aria-expanded="false" aria-controls="menu">メニュー</button>
+    <div id="menu"><a href="index.html">ホーム</a><a href="products.html" aria-current="page">商品紹介</a><a href="shop.html">ショップ</a><a href="company.html">会社概要</a></div>
+    <a class="buy" href="https://www.rakuten.co.jp/oceanrepair/" target="_blank" rel="noopener">楽天で購入</a>
+  </nav>
 </header>
 
-<main class="products-page">
-
-  <section class="products-hero">
+<main>
+<section class="page-head">
     <h1>商品紹介</h1>
     <p>用途別に選べる、プロ仕様の補修・保護ソリューション</p>
   </section>
 
-  <section class="products-list">
-
-    <!-- マルチリペア -->
-    <div class="product-card">
-      <img src="png/compass1732929653.webp" alt="マルチリペア">
+  <section class="list">
+    <svg class="edge" data-color="#ffffff" data-flip aria-hidden="true"><path/></svg>
+    <a class="card" href="multi-repair.html">
+      <span class="shot"><img src="png/repair-photo.webp" alt="マルチリペアの缶" width="319" height="630"></span>
       <h2>マルチリペア</h2>
-      <p>あらゆる素材に対応する超強力補修材。防水・接着・補修をこれ一本で。</p>
-      <a href="multi-repair.html" class="btn">詳細を見る</a>
-    </div>
-
-    <!-- セメントボンダー -->
-    <div class="product-card">
-      <img src="png/compass1732928396.jpg" alt="セメントボンダー">
+      <p>さまざまな素材に、接着や塗装がしっかりつく表面処理材です。</p>
+      <span class="more">詳しく見る</span>
+    </a>
+    <a class="card" href="cement-bonder.html">
+      <span class="shot"><img src="png/bonder-photo.webp" alt="セメントボンダーの缶" width="720" height="706"></span>
       <h2>セメントボンダー</h2>
       <p>コンクリート・モルタル専用。高い密着力で剥離を防止。</p>
-      <a href="cement-bonder.html" class="btn">詳細を見る</a>
-    </div>
-
-    <!-- 雨水まもる君 -->
-    <div class="product-card">
-      <img src="png/雨水まもる君500gNEW.png" alt="雨水まもる君">
+      <span class="more">詳しく見る</span>
+    </a>
+    <a class="card" href="rain-guard.html">
+      <span class="shot"><img src="png/rain-photo.webp" alt="雨水まもる君の缶" width="720" height="687"></span>
       <h2>雨水まもる君</h2>
       <p>強力な防水・防食性能。雨漏り対策や屋外補修に最適。</p>
-      <a href="rain-guard.html" class="btn">詳細を見る</a>
-    </div>
-
-    <!-- マルチディフェンダー -->
-    <div class="product-card">
-      <img src="png/マルチディフェンダー.jpg" alt="マルチディフェンダー">
+      <span class="more">詳しく見る</span>
+    </a>
+    <a class="card" href="multi-defender.html">
+      <span class="shot"><img src="png/cans/defender.webp" alt="マルチディフェンダーの缶" width="246" height="515"></span>
       <h2>マルチディフェンダー</h2>
-      <p>防錆・防食・耐候性に優れたコーティング材。</p>
-      <a href="multi-defender.html" class="btn">詳細を見る</a>
-    </div>
-
-    <!-- Wood Guard Pro -->
-    <div class="product-card">
-      <img src="png/WoodguardPro.jpg" alt="Wood Guard Pro">
-      <h2>Wood Guard Pro</h2>
-      <p>木材専用保護剤。防腐・防水・長期耐久を実現。</p>
-      <a href="woodguardpro.html" class="btn">詳細を見る</a>
-    </div>
-
+      <p>防水と粘着グリップを両立。スポーツ用品にも使えるコート剤。</p>
+      <span class="more">詳しく見る</span>
+    </a>
+    <a class="card" href="woodguardpro.html">
+      <span class="shot"><img src="png/wood-photo.webp" alt="WoodguardProの缶" width="720" height="680"></span>
+      <h2>WoodguardPro</h2>
+      <p>木材の風合いを保ちながら、防水・防蝕・紫外線対策を同時に。</p>
+      <span class="more">詳しく見る</span>
+    </a>
   </section>
-
 </main>
 
-<footer class="site-footer">
-
-  <div class="footer-inner">
-
-    
-    <div class="footer-company">
-      <h3>Ocean Repair</h3>
-      <p>
-        高性能 接着・補修・防水ソリューション<br>
-        株式会社OCEAN REPAIR
-      </p>
-      <p class="footer-address">
-        〒192-0911<br>
-        東京都八王子市打越町1157-16<br>
-        TEL：042-636-7360
-      </p>
-    </div>
-
-    
-    <div class="footer-nav">
-      <h4>サイトメニュー</h4>
-      <ul>
-        <li><a href="index.html">ホーム</a></li>
-        <li><a href="products.html">商品紹介</a></li>
-        <li><a href="shop.html">ショップ</a></li>
-        <li><a href="company.html">会社概要</a></li>
-      </ul>
-    </div>
-
-    
-    <div class="footer-links">
-      <h4>公式リンク</h4>
-      <ul>
-        <li><a href="https://www.rakuten.co.jp/oceanrepair/" target="_blank">楽天公式ショップ</a></li>
-        <li><a href="https://www.instagram.com/ocean.repair/" target="_blank">Instagram</a></li>
-        <li><a href="https://www.youtube.com/@oceanrepair" target="_blank">YouTube</a></li>
-        <li><a href="https://lite.tiktok.com/t/ZS9epU5FXoA6Y-mF6Z2/" target="_blank">TikTok</a></li>
-      </ul>
-    </div>
-
-  </div>
-
-  <div class="footer-bottom">
-    <p>© 2025 Ocean Repair. All rights reserved.</p>
-  </div>
-
+<footer>
+  <div><p class="logo">Ocean Repair</p><p>接着・塗装・滑り止め<br>株式会社OCEAN REPAIR</p></div>
+  <address>〒192-0911 東京都八王子市打越町1157-16<br><a class="mail" href="mailto:oceanrepair@e-mail.jp">oceanrepair@e-mail.jp</a><br>TEL：<a href="tel:042-636-7360">042-636-7360</a></address>
+  <div class="links"><a href="index.html">ホーム</a><a href="products.html" aria-current="page">商品紹介</a><a href="shop.html">ショップ</a><a href="company.html">会社概要</a></div>
+  <div class="links"><a href="https://www.rakuten.co.jp/oceanrepair/" target="_blank" rel="noopener">楽天公式ショップ</a><a href="https://www.instagram.com/ocean.repair/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@oceanrepair" target="_blank" rel="noopener">YouTube</a><a href="https://lite.tiktok.com/t/ZS9epU5FXoA6Y-mF6Z2/" target="_blank" rel="noopener">TikTok</a></div>
+  <p class="copy">© 2026 Ocean Repair. All rights reserved.</p>
 </footer>
-
-<script>
-const hamburger = document.getElementById("hamburger");
-const navMenu = document.getElementById("nav-menu");
-
-hamburger.addEventListener("click", function(){
-  navMenu.classList.toggle("active");
-});
-</script>
 
 </body>
 </html>
