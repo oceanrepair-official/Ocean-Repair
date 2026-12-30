@@ -107,6 +107,10 @@ address{font-style:normal}.mail{font-size:20px;font-weight:700;text-decoration:n
 .intro{grid-template-columns:1fr 1.5fr;align-items:center;padding-top:40px}.intro img{display:block;width:auto;height:auto;max-height:400px;margin:auto}.intro h2{margin-bottom:14px}.intro .rows{margin-top:24px}
 .steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
 .steps li{counter-increment:s;font-size:16px}.steps li::before{content:counter(s);display:block;font-size:56px;font-weight:900;line-height:1.2;color:var(--blue)}.steps strong{display:block;font-size:20px}
+.gift{background:var(--blue);color:#fff;display:grid;grid-template-columns:1.2fr 1fr;gap:20px 5vw;align-items:center;padding-block:56px}
+.gift p{font-size:clamp(20px,2.2vw,28px);font-weight:700}.gift h2{font-size:clamp(32px,4.4vw,60px)}.gift .big{margin-top:24px}
+.set{display:flex;align-items:center;justify-content:center;gap:18px}.set>img{width:auto;height:300px}.set span{position:relative;flex:0 1 330px}.set svg{display:block;width:100%}.set span img{position:absolute;inset:0;margin:auto;width:auto;height:62%}
+.tag{display:inline-block;margin:8px 14px 0 0;padding:2px 16px;border-radius:99px;background:var(--blue);color:#fff;font-size:15px;font-weight:700}
 .split.wide{grid-template-columns:1fr}
 .gallery{background:#fff;display:flex;flex-wrap:wrap;justify-content:center;gap:18px;padding-block:80px}.gallery a{width:calc((100% - 36px)/3)}.gallery:has(a:nth-child(4):last-child) a{width:calc((100% - 54px)/4)}
 .gallery img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 0 0 1px #2231341a}
@@ -140,6 +144,7 @@ address{font-style:normal}.mail{font-size:20px;font-weight:700;text-decoration:n
   .can-hero{height:94svh;min-height:600px}.title h1{font-size:min(38px,8.6vw)}.title{top:auto;bottom:12vh;transform:none;width:auto;right:20px}.title a{margin-top:16px}
   .title .hint{display:none}.can-hero .fallback{left:50%;top:38%;height:44%}.fallback{max-width:74%}
   .steps{grid-template-columns:1fr 1fr}
+  .gift{grid-template-columns:1fr;text-align:center}.set>img{height:210px}.set span{flex-basis:220px}
   .gallery{padding-block:56px}.gallery a,.gallery:has(a:nth-child(4):last-child) a{width:100%}
   .others .picker{grid-template-columns:repeat(4,1fr)}
 }
